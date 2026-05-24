@@ -64,9 +64,7 @@ The centerpiece of SonicSense’s interactive design is its ability to turn soun
 
 ---
 
-## 🚀 Key Technical Highlights (Ready for your Resume)
-
-If you are applying to **AI/ML, CoreOS, or CoreAudio Engineering roles at Apple**, this project serves as a showcase of low-level ecosystem engineering:
+## 🚀 Key Technical Highlights
 
 *   **vDSP Vectorized Math Kernels:** Implemented zero-copy real-to-complex FFT ($16,384$-point) using the `Accelerate` framework. Extracts Hann-windowed RMS dBFS, half-wave rectified spectral flux (acoustic volatility), and tri-band spectral energy (low/mid/high ratio sum via `vDSP_svesq`) in **$< 1.0\text{ms}$** of CPU execution time, maximizing battery efficiency.
 *   **Apple Neural Engine (ANE) Acceleration:** Integrated Apple's `SoundAnalysis` framework (`SNAudioStreamAnalyzer`) to stream raw PCM buffers directly to a YAMNet neural network classifier, ensuring inference is compiled and executed on the low-power Neural Engine rather than the CPU/GPU.
